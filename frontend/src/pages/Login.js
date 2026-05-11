@@ -27,7 +27,7 @@ export default function Login() {
     <div className="auth-page">
       <div className="auth-card card">
         <div style={{ textAlign: 'center', marginBottom: 32 }}>
-          <div style={{ fontSize: 48, marginBottom: 8 }}>📦</div>
+          {/*<div style={{ fontSize: 48, marginBottom: 8 }}>📦</div>*/}
           <h1 className="auth-title">InvenTrack</h1>
           <p className="auth-subtitle">Sign in to your account</p>
         </div>
@@ -43,17 +43,17 @@ export default function Login() {
               value={form.password} onChange={e => setForm({ ...form, password: e.target.value })} required />
           </div>
           <button type="submit" className="btn btn-primary" style={{ width: '100%', marginTop: 8 }} disabled={loading}>
-            {loading ? '⏳ Signing in...' : '🔐 Sign In'}
+            {loading ? ' Signing in...' : ' Sign In'}
           </button>
         </form>
         <div className="divider" />
         <p className="text-sm text-muted" style={{ textAlign: 'center' }}>
           Don't have an account? <Link to="/register" className="text-primary">Register</Link>
         </p>
-        <div style={{ marginTop: 16, padding: 12, background: 'var(--bg3)', borderRadius: 8 }}>
+        {/*<div style={{ marginTop: 16, padding: 12, background: 'var(--bg3)', borderRadius: 8 }}>
           <p className="text-xs text-muted" style={{ marginBottom: 4 }}>Demo credentials:</p>
           <p className="text-xs mono">admin@demo.com / admin123</p>
-        </div>
+        </div>*/}
       </div>
     </div>
   );

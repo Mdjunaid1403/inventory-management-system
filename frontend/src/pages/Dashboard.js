@@ -24,13 +24,13 @@ export default function Dashboard() {
   ];
 
   const statCards = [
-    { label: 'Total Products', value: stats.totalProducts, icon: '📦', color: '#6366f1' },
-    { label: 'Total Value', value: `₹${stats.totalValue?.toLocaleString('en-IN') || 0}`, icon: '💰', color: '#22c55e' },
-    { label: 'Low Stock', value: stats.lowStock, icon: '⚠️', color: '#f59e0b' },
-    { label: 'Out of Stock', value: stats.outOfStock, icon: '❌', color: '#ef4444' },
-    { label: 'Categories', value: stats.totalCategories, icon: '🏷️', color: '#3b82f6' },
-    { label: 'Suppliers', value: stats.totalSuppliers, icon: '🏭', color: '#8b5cf6' },
-    { label: 'Transactions', value: stats.totalTransactions, icon: '🔄', color: '#06b6d4' },
+    { label: 'Total Products', value: stats.totalProducts,  color: '#6366f1' },
+    { label: 'Total Value', value: `₹${stats.totalValue?.toLocaleString('en-IN') || 0}`, color: '#22c55e' },
+    { label: 'Low Stock', value: stats.lowStock,  color: '#f59e0b' },
+    { label: 'Out of Stock', value: stats.outOfStock,  color: '#ef4444' },
+    { label: 'Categories', value: stats.totalCategories, color: '#3b82f6' },
+    { label: 'Suppliers', value: stats.totalSuppliers,  color: '#8b5cf6' },
+    { label: 'Transactions', value: stats.totalTransactions, color: '#06b6d4' },
   ];
 
   return (
@@ -38,7 +38,7 @@ export default function Dashboard() {
       <div className="page-header">
         <div>
           <h1 className="page-title">Dashboard</h1>
-          <p className="page-subtitle">Welcome back, {user?.name} 👋</p>
+          <p className="page-subtitle">Welcome back, {user?.name} </p>
         </div>
       </div>
 
@@ -70,6 +70,7 @@ export default function Dashboard() {
         <div className="card">
           <h3 className="fw-700 mb-16">Stock Status</h3>
           <ResponsiveContainer width="100%" height={220}>
+            
             <PieChart>
               <Pie data={stockData} cx="50%" cy="50%" outerRadius={80} dataKey="value" label={({ name, value }) => `${name}: ${value}`}>
                 {stockData.map((_, i) => <Cell key={i} fill={COLORS[i]} />)}

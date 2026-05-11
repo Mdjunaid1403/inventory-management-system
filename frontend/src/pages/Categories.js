@@ -56,13 +56,13 @@ export default function Categories() {
       </div>
 
       {loading ? <div className="spinner" /> : categories.length === 0 ? (
-        <div className="empty-state"><div className="icon">🏷️</div><p>No categories found</p></div>
+        <div className="empty-state">{/*<div className="icon">🏷️</div>*/}<p>No categories found</p></div>
       ) : (
         <div className="grid-3">
           {categories.map(c => (
             <div key={c._id} className="card" style={{ borderTop: `3px solid ${c.color}` }}>
               <div className="flex justify-between items-center mb-8">
-                <span style={{ fontSize: 28 }}>🏷️</span>
+                {/*<span style={{ fontSize: 28 }}>🏷️</span>*/}
                 <div style={{ display: 'flex', gap: 6 }}>
                   <button className="btn btn-secondary btn-sm btn-icon" onClick={() => openEdit(c)}>✏️</button>
                   <button className="btn btn-danger btn-sm btn-icon" onClick={() => handleDelete(c._id)}>🗑️</button>

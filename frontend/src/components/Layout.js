@@ -4,11 +4,11 @@ import { useAuth } from '../context/AuthContext';
 import toast from 'react-hot-toast';
 
 const navItems = [
-  { to: '/dashboard', label: 'Dashboard', icon: '📊' },
-  { to: '/products', label: 'Products', icon: '📦' },
-  { to: '/categories', label: 'Categories', icon: '🏷️' },
-  { to: '/suppliers', label: 'Suppliers', icon: '🏭' },
-  { to: '/transactions', label: 'Transactions', icon: '🔄' },
+  { to: '/dashboard', label: 'Dashboard' },
+  { to: '/products', label: 'Products' },
+  { to: '/categories', label: 'Categories' },
+  { to: '/suppliers', label: 'Suppliers' },
+  { to: '/transactions', label: 'Transactions' },
 ];
 
 export default function Layout() {
@@ -25,7 +25,7 @@ export default function Layout() {
     <div className="layout">
       <aside className="sidebar">
         <div className="sidebar-logo">
-          <span>📦</span>
+          <span></span>
           <span>InvenTrack</span>
         </div>
         <nav className="sidebar-nav">
@@ -52,7 +52,7 @@ export default function Layout() {
             </div>
           </div>
           <button className="btn btn-secondary btn-sm" style={{ width: '100%', marginTop: 12 }} onClick={handleLogout}>
-            🚪 Logout
+             Logout
           </button>
         </div>
       </aside>

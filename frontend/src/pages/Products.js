@@ -257,9 +257,9 @@ export default function Products() {
                 <div className="form-group">
                   <label className="form-label">Transaction Type</label>
                   <select className="form-control" value={stockForm.type} onChange={e => setStockForm({ ...stockForm, type: e.target.value })}>
-                    <option value="stock_in">📈 Stock In</option>
-                    <option value="stock_out">📉 Stock Out</option>
-                    <option value="adjustment">🔧 Adjustment (set absolute)</option>
+                    <option value="stock_in"> Stock In</option>
+                    <option value="stock_out"> Stock Out</option>
+                    <option value="adjustment"> Adjustment (set absolute)</option>
                   </select>
                 </div>
                 <div className="form-group">

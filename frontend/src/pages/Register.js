@@ -51,12 +51,11 @@ export default function Register() {
             <label className="form-label">Role</label>
             <select className="form-control" value={form.role} onChange={e => setForm({ ...form, role: e.target.value })}>
               <option value="staff">Staff</option>
-              <option value="manager">Manager</option>
               <option value="admin">Admin</option>
             </select>
           </div>
           <button type="submit" className="btn btn-primary" style={{ width: '100%', marginTop: 8 }} disabled={loading}>
-            {loading ? '⏳ Creating...' : '✨ Create Account'}
+            {loading ? '⏳ Creating...' : ' Create Account'}
           </button>
         </form>
         <div className="divider" />
